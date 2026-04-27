@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #D2691E; /* chocolate - warm terracotta */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #8B4513; /* saddlebrown - rich brown */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #FF6B35; /* tomato - vibrant orange */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Background Colors */
+    --color-background: #FEFEFE; /* snow - clean canvas */
+    --color-foreground: #2C1810; /* dark brown */
+    
+    /* Surface Colors */
+    --color-surface: #F8F6F3; /* linen - subtle warmth */
+    --color-surface-foreground: #2C1810; /* dark brown */
+    
+    /* Card Colors */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #2C1810; /* dark brown */
+    
+    /* Popover Colors */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C1810; /* dark brown */
+    
+    /* Muted Colors */
+    --color-muted: #F8F6F3; /* linen */
+    --color-muted-foreground: #6B4E3D; /* medium brown */
+    
+    /* Border & Input */
+    --color-border: rgba(107, 78, 61, 0.2); /* medium brown with opacity */
+    --color-input: rgba(107, 78, 61, 0.2); /* medium brown with opacity */
+    --color-ring: #D2691E; /* chocolate */
+    
+    /* Semantic Colors */
+    --color-success: #228B22; /* forestgreen */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    --color-warning: #DAA520; /* goldenrod */
+    --color-warning-foreground: #2C1810; /* dark brown */
+    
+    --color-error: #CD5C5C; /* indianred */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    --color-destructive: #CD5C5C; /* indianred */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #2C1810; /* dark brown */
+    --color-text-secondary: #6B4E3D; /* medium brown */
+    
+    /* Radius */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --color-background: #1A1A1A; /* rich black */
+    --color-foreground: #F8F6F3; /* linen */
+    
+    --color-card: #2C1810; /* dark brown */
+    --color-card-foreground: #F8F6F3; /* linen */
+    
+    --color-popover: #2C1810; /* dark brown */
+    --color-popover-foreground: #F8F6F3; /* linen */
+    
+    --color-surface: #2C1810; /* dark brown */
+    --color-surface-foreground: #F8F6F3; /* linen */
+    
+    --color-muted: #3D2817; /* darker brown */
+    --color-muted-foreground: #C4A68A; /* light brown */
+    
+    --color-border: rgba(196, 166, 138, 0.2); /* light brown with opacity */
+    --color-input: rgba(196, 166, 138, 0.2); /* light brown with opacity */
+    
+    --color-text-primary: #F8F6F3; /* linen */
+    --color-text-secondary: #C4A68A; /* light brown */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
